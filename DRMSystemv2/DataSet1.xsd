@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1" msprop:Generator_UserDSName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dtSalary" msprop:Generator_TableClassName="dtSalaryDataTable" msprop:Generator_TableVarName="tabledtSalary" msprop:Generator_RowChangedName="dtSalaryRowChanged" msprop:Generator_TablePropName="dtSalary" msprop:Generator_RowDeletingName="dtSalaryRowDeleting" msprop:Generator_RowChangingName="dtSalaryRowChanging" msprop:Generator_RowEvHandlerName="dtSalaryRowChangeEventHandler" msprop:Generator_RowDeletedName="dtSalaryRowDeleted" msprop:Generator_RowClassName="dtSalaryRow" msprop:Generator_UserTableName="dtSalary" msprop:Generator_RowEvArgName="dtSalaryRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="id" msprop:Generator_ColumnVarNameInTable="columnid" msprop:Generator_ColumnPropNameInRow="id" msprop:Generator_ColumnPropNameInTable="idColumn" msprop:Generator_UserColumnName="id" type="xs:string" minOccurs="0" />
+              <xs:element name="user_id" msprop:Generator_ColumnVarNameInTable="columnuser_id" msprop:Generator_ColumnPropNameInRow="user_id" msprop:Generator_ColumnPropNameInTable="user_idColumn" msprop:Generator_UserColumnName="user_id" type="xs:string" minOccurs="0" />
+              <xs:element name="fullname" msprop:Generator_ColumnVarNameInTable="columnfullname" msprop:Generator_ColumnPropNameInRow="fullname" msprop:Generator_ColumnPropNameInTable="fullnameColumn" msprop:Generator_UserColumnName="fullname" type="xs:string" minOccurs="0" />
+              <xs:element name="from_date" msprop:Generator_ColumnVarNameInTable="columnfrom_date" msprop:Generator_ColumnPropNameInRow="from_date" msprop:Generator_ColumnPropNameInTable="from_dateColumn" msprop:Generator_UserColumnName="from_date" type="xs:string" minOccurs="0" />
+              <xs:element name="to_date" msprop:Generator_ColumnVarNameInTable="columnto_date" msprop:Generator_ColumnPropNameInRow="to_date" msprop:Generator_ColumnPropNameInTable="to_dateColumn" msprop:Generator_UserColumnName="to_date" type="xs:string" minOccurs="0" />
+              <xs:element name="earning_basic" msprop:Generator_ColumnVarNameInTable="columnearning_basic" msprop:Generator_ColumnPropNameInRow="earning_basic" msprop:Generator_ColumnPropNameInTable="earning_basicColumn" msprop:Generator_UserColumnName="earning_basic" type="xs:string" minOccurs="0" />
+              <xs:element name="overtime" msprop:Generator_ColumnVarNameInTable="columnovertime" msprop:Generator_ColumnPropNameInRow="overtime" msprop:Generator_ColumnPropNameInTable="overtimeColumn" msprop:Generator_UserColumnName="overtime" type="xs:string" minOccurs="0" />
+              <xs:element name="holiday" msprop:Generator_ColumnVarNameInTable="columnholiday" msprop:Generator_ColumnPropNameInRow="holiday" msprop:Generator_ColumnPropNameInTable="holidayColumn" msprop:Generator_UserColumnName="holiday" type="xs:string" minOccurs="0" />
+              <xs:element name="others" msprop:Generator_ColumnVarNameInTable="columnothers" msprop:Generator_ColumnPropNameInRow="others" msprop:Generator_ColumnPropNameInTable="othersColumn" msprop:Generator_UserColumnName="others" type="xs:string" minOccurs="0" />
+              <xs:element name="deductions_tax" msprop:Generator_ColumnVarNameInTable="columndeductions_tax" msprop:Generator_ColumnPropNameInRow="deductions_tax" msprop:Generator_ColumnPropNameInTable="deductions_taxColumn" msprop:Generator_UserColumnName="deductions_tax" type="xs:string" minOccurs="0" />
+              <xs:element name="sss" msprop:Generator_ColumnVarNameInTable="columnsss" msprop:Generator_ColumnPropNameInRow="sss" msprop:Generator_ColumnPropNameInTable="sssColumn" msprop:Generator_UserColumnName="sss" type="xs:string" minOccurs="0" />
+              <xs:element name="philhealth" msprop:Generator_ColumnVarNameInTable="columnphilhealth" msprop:Generator_ColumnPropNameInRow="philhealth" msprop:Generator_ColumnPropNameInTable="philhealthColumn" msprop:Generator_UserColumnName="philhealth" type="xs:string" minOccurs="0" />
+              <xs:element name="total_earnings" msprop:Generator_ColumnVarNameInTable="columntotal_earnings" msprop:Generator_ColumnPropNameInRow="total_earnings" msprop:Generator_ColumnPropNameInTable="total_earningsColumn" msprop:Generator_UserColumnName="total_earnings" type="xs:string" minOccurs="0" />
+              <xs:element name="total_deductions" msprop:Generator_ColumnVarNameInTable="columntotal_deductions" msprop:Generator_ColumnPropNameInRow="total_deductions" msprop:Generator_ColumnPropNameInTable="total_deductionsColumn" msprop:Generator_UserColumnName="total_deductions" type="xs:string" minOccurs="0" />
+              <xs:element name="net_earning" msprop:Generator_ColumnVarNameInTable="columnnet_earning" msprop:Generator_ColumnPropNameInRow="net_earning" msprop:Generator_ColumnPropNameInTable="net_earningColumn" msprop:Generator_UserColumnName="net_earning" type="xs:string" minOccurs="0" />
+              <xs:element name="position" msprop:Generator_ColumnVarNameInTable="columnposition" msprop:Generator_ColumnPropNameInRow="position" msprop:Generator_ColumnPropNameInTable="positionColumn" msprop:Generator_UserColumnName="position" type="xs:string" minOccurs="0" />
+              <xs:element name="absences" msprop:Generator_ColumnVarNameInTable="columnabsences" msprop:Generator_ColumnPropNameInRow="absences" msprop:Generator_ColumnPropNameInTable="absencesColumn" msprop:Generator_UserColumnName="absences" type="xs:string" minOccurs="0" />
+              <xs:element name="otherdeduction" msprop:Generator_ColumnVarNameInTable="columnotherdeduction" msprop:Generator_ColumnPropNameInRow="otherdeduction" msprop:Generator_ColumnPropNameInTable="otherdeductionColumn" msprop:Generator_UserColumnName="otherdeduction" type="xs:string" minOccurs="0" />
+              <xs:element name="pagibig" msprop:Generator_ColumnVarNameInTable="columnpagibig" msprop:Generator_ColumnPropNameInRow="pagibig" msprop:Generator_ColumnPropNameInTable="pagibigColumn" msprop:Generator_UserColumnName="pagibig" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
